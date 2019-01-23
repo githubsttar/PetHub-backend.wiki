@@ -4,4 +4,4 @@ We briefly outlined our MVP:
 - 'Tag' and 'Pets_tag' tables will keep track on pets' status
 
 We briefly discussed the routings for UI:
-![day2-modeling](public/Modeling.jpg)
+![day2-modeling](https://github.com/githubsttar/PetHub-backend/blob/master/public/Modeling.jpg)
